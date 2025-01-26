@@ -164,7 +164,8 @@
 13. Optimización de rutas de visitas
 
      Historia:Como vendedor, cuando accedo a mi programación diaria, dado que el sistema opera normalmente, quiero consultar y optimizar mi ruta de visitas para maximizar mi tiempo. Esto debe suceder en menos de 2 segundos.
-*Fuente: Vendedor.
+
+* Fuente: Vendedor.
 * Estímulo: Consulta de la programación diaria de visitas.
 * Artefacto: Sistema de rutas y optimización de visitas.
 * Ambiente: Operación normal.
