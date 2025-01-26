@@ -136,14 +136,14 @@
 
 11. Actualización del inventario
 
-   Historia:Como encargado de logística, cuando se registra la salida de productos de la bodega, dado que el sistema opera normalmente, quiero que el inventario se actualice automáticamente para mantener información precisa. Esto debe suceder en tiempo real.
+    Historia:Como encargado de logística, cuando se registra la salida de productos de la bodega, dado que el sistema opera normalmente, quiero que el inventario se actualice automáticamente para mantener información precisa. Esto debe suceder en tiempo real.
 
-*Fuente: Encargado de Logística.
-*Estímulo: Registro de la salida de productos de la bodega.
-*Artefacto: Sistema de gestión de inventarios.
-*Ambiente: Operación normal.
-*Respuesta: Actualizar automáticamente la información del inventario.
-*Medida de la respuesta: En tiempo real.
+* Fuente: Encargado de Logística.
+* Estímulo: Registro de la salida de productos de la bodega.
+* Artefacto: Sistema de gestión de inventarios.
+* Ambiente: Operación normal.
+* Respuesta: Actualizar automáticamente la información del inventario.
+* Medida de la respuesta: En tiempo real.
 
 ***
 
@@ -151,22 +151,22 @@
 
     Historia: Como vendedor, cuando visito una tienda, dado que el sistema opera normalmente, quiero grabar un video de la disposición de los productos para alimentar el algoritmo de recomendación. Esto debe estar disponible para su análisis en menos de 2 segundos.
 
-*Fuente: Vendedor.
-*Estímulo: Solicitud para grabar un video de la disposición de productos en la tienda.
-*Artefacto: Sistema de grabación integrado al algoritmo de recomendación.
-*Ambiente: Operación normal.
-*Respuesta: Procesar y almacenar el video para el análisis del algoritmo de recomendación.
-*Medida de la respuesta: Disponible para análisis en menos de 2 segundos.
+* Fuente: Vendedor.
+* Estímulo: Solicitud para grabar un video de la disposición de productos en la tienda.
+* Artefacto: Sistema de grabación integrado al algoritmo de recomendación.
+* Ambiente: Operación normal.
+* Respuesta: Procesar y almacenar el video para el análisis del algoritmo de recomendación.
+* Medida de la respuesta: Disponible para análisis en menos de 2 segundos.
 
 
 ***
 
-3. Optimización de rutas de visitas
+13. Optimización de rutas de visitas
 
      Historia:Como vendedor, cuando accedo a mi programación diaria, dado que el sistema opera normalmente, quiero consultar y optimizar mi ruta de visitas para maximizar mi tiempo. Esto debe suceder en menos de 2 segundos.
 *Fuente: Vendedor.
-*Estímulo: Consulta de la programación diaria de visitas.
-*Artefacto: Sistema de rutas y optimización de visitas.
-*Ambiente: Operación normal.
-*Respuesta: Generar una ruta optimizada basada en tiempo y localización.
-*Medida de la respuesta: En menos de 2 segundos.
+* Estímulo: Consulta de la programación diaria de visitas.
+* Artefacto: Sistema de rutas y optimización de visitas.
+* Ambiente: Operación normal.
+* Respuesta: Generar una ruta optimizada basada en tiempo y localización.
+* Medida de la respuesta: En menos de 2 segundos.
